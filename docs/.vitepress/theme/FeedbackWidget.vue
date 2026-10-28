@@ -107,7 +107,7 @@ async function submitFeedback() {
     payload.append('email', form.email.trim())
     payload.append('message', form.message.trim())
     payload.append('website', form.website)
-    payload.append('source', 'LargeModelKit docs')
+    payload.append('source', 'AiBlock Large Model Kit docs')
     payload.append('pageTitle', document.title)
     payload.append('pageUrl', window.location.href)
     payload.append('version', '')
